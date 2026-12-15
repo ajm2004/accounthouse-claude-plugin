@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "accounthouse",
+  "description": "AccountHouse for Claude: understand and manage household money with your AccountHouse account.",
+  "owner": {
+    "name": "Ajay Menon",
+    "url": "https://www.theaccounthouse.com"
+  },
+  "plugins": [
+    {
+      "name": "accounthouse",
+      "source": "./plugins/accounthouse",
+      "description": "Review spending, plan and adjust budgets, track bills and subscriptions, record expenses and keep plans you can continue later, with your AccountHouse account.",
+      "category": "productivity",
+      "tags": ["household budget", "expenses", "bills", "subscriptions", "savings goals", "personal finance"]
+    }
+  ]
+}

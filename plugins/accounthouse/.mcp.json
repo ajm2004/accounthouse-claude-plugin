@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "accounthouse": {
+      "type": "http",
+      "url": "https://api.theaccounthouse.com/mcp"
+    }
+  }
+}
