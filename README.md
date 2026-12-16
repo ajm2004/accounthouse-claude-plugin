@@ -9,18 +9,11 @@ This repository holds only the plugin: a manifest, the address of the AccountHou
 an icon, and this documentation. There is no code to run. AccountHouse itself, including the server the plugin
 talks to, is not here.
 
-## Install
+## Getting started
 
-In Claude, the plugin is listed in the directory as **AccountHouse**. In Claude Code you can also add it from here:
-
-```
-/plugin marketplace add ajm2004/accounthouse-claude-plugin
-/plugin install accounthouse@accounthouse
-```
-
-The first time Claude uses it, AccountHouse asks you to sign in and choose what Claude may see and change, and in
-which of your households. The plugin itself is in [`plugins/accounthouse`](plugins/accounthouse), with its own
-README describing what it sends and where.
+Find **AccountHouse** in the Claude directory and add it. The first time Claude uses it, AccountHouse asks you to
+sign in and choose what Claude may see and change, and in which of your households. The plugin itself is in
+[plugins/accounthouse](plugins/accounthouse), with its own README describing what it sends and where.
 
 If you already connected the AccountHouse connector in Claude, you have the same tools; the plugin adds the skills.
 
@@ -33,4 +26,4 @@ AccountHouse under AI assistants.
 ## Privacy Policy
 
 https://www.theaccounthouse.com/privacy. Support: https://www.theaccounthouse.com/contact.
-Setup and help: https://www.theaccounthouse.com/ai-assistants.
+Help: https://www.theaccounthouse.com/ai-assistants.

@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "accounthouse",
   "displayName": "AccountHouse",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Understand and manage household money in Claude: review spending, plan and adjust budgets, track bills and subscriptions, record and correct expenses and income, follow savings goals and money owed, and keep plans you can continue later. Connects to your AccountHouse account; you choose what is shared and what can be changed.",
   "author": {
     "name": "Ajay Menon",
